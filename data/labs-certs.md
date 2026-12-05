@@ -6,7 +6,7 @@
 
 | Name | Issuer | Issue Date | Status | Credential ID |
 |------|--------|-----------|--------|---------------|
-| Microsoft Azure Fundamentals (AZ-900) | Microsoft | 2025-06-01 | Active | AZ-900 |
+| Microsoft Azure Fundamentals (AZ-900) | Microsoft | 2025-09-20 | Active | AZ-900 |
 | CompTIA Security+ | CompTIA | 2026-06-22 | Active | SY0-701 |
 | ISC2 Certified in Cybersecurity (CC) | ISC2 | 2026-07-13 | Active | CC |
 | Cato Networks SSE Expert Certification | Cato Networks | 2026-10-31 | Active |  |
